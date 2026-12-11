@@ -65,3 +65,13 @@ This is a conceptual demonstration using fictional data and sample workflows. It
 
 **Project Category:** Examination Administration  
 **Author:** Abhishek Suvarna
+## Download Examination Management Tracker
+
+[Download Excel Tracker](examination-management-tracker.xlsx)
+
+## Workbook Modules
+- Examination dashboard
+- Question paper submission tracking
+- Examiner and evaluation tracking
+- Result processing checklist
+- Result publication status
