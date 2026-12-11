@@ -57,3 +57,13 @@ To document practical ideas and demonstrate how technology and structured digita
 
 **Project Category:** Academic Administration and E-Governance  
 **Author:** Abhishek Suvarna
+## Download Sample Dashboard
+
+[Download Student Grievance Dashboard](student-grievance-dashboard.xlsx)
+
+## Workbook Features
+- 60 fictional grievance records
+- Category-wise analysis
+- Priority and status tracking
+- Pending and resolved grievances
+- Dashboard with charts
